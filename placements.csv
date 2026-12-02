@@ -1,0 +1,201 @@
+Student_ID,Department,Company,Status,Package_LPA
+STU001,Civil,TCS,Placed,7
+STU002,IT,Wipro,Placed,4
+STU003,Civil,Cognizant,Placed,3
+STU004,CSE,Accenture,Placed,6
+STU005,ME,Accenture,Placed,11
+STU006,EE,Capgemini,Placed,12
+STU007,ECE,Wipro,Placed,9
+STU008,ECE,Wipro,Placed,6
+STU009,ECE,Infosys,Placed,9
+STU010,CSE,Amazon,Placed,12
+STU011,ECE,Capgemini,Placed,11
+STU012,CSE,Not Placed,Not Placed,0
+STU013,CSE,Amazon,Placed,12
+STU014,IT,TCS,Placed,6
+STU015,ECE,Accenture,Placed,4
+STU016,EE,Capgemini,Placed,8
+STU017,IT,Amazon,Placed,6
+STU018,Civil,Infosys,Placed,12
+STU019,Civil,Accenture,Placed,5
+STU020,EE,Not Placed,Not Placed,0
+STU021,ECE,Amazon,Placed,3
+STU022,IT,Amazon,Placed,9
+STU023,ECE,Accenture,Placed,12
+STU024,Civil,Accenture,Placed,10
+STU025,EE,Not Placed,Not Placed,0
+STU026,IT,Wipro,Placed,6
+STU027,Civil,Cognizant,Placed,12
+STU028,EE,Accenture,Placed,5
+STU029,ME,Not Placed,Not Placed,0
+STU030,CSE,Infosys,Placed,5
+STU031,Civil,Cognizant,Placed,12
+STU032,CSE,Not Placed,Not Placed,0
+STU033,EE,Not Placed,Not Placed,0
+STU034,ME,TCS,Placed,4
+STU035,Civil,Amazon,Placed,4
+STU036,ECE,Not Placed,Not Placed,0
+STU037,IT,Not Placed,Not Placed,0
+STU038,CSE,Wipro,Placed,11
+STU039,CSE,Accenture,Placed,5
+STU040,ECE,TCS,Placed,12
+STU041,ECE,Not Placed,Not Placed,0
+STU042,CSE,Amazon,Placed,7
+STU043,IT,Accenture,Placed,12
+STU044,CSE,Capgemini,Placed,4
+STU045,ME,Wipro,Placed,10
+STU046,ME,Deloitte,Placed,11
+STU047,ME,Not Placed,Not Placed,0
+STU048,IT,Deloitte,Placed,9
+STU049,Civil,Capgemini,Placed,11
+STU050,EE,Accenture,Placed,6
+STU051,CSE,TCS,Placed,12
+STU052,ME,Accenture,Placed,3
+STU053,CSE,Accenture,Placed,4
+STU054,CSE,Infosys,Placed,11
+STU055,IT,Capgemini,Placed,6
+STU056,ME,Capgemini,Placed,6
+STU057,EE,Not Placed,Not Placed,0
+STU058,IT,Infosys,Placed,9
+STU059,ECE,Not Placed,Not Placed,0
+STU060,EE,Not Placed,Not Placed,0
+STU061,Civil,Infosys,Placed,3
+STU062,EE,Infosys,Placed,6
+STU063,IT,Capgemini,Placed,5
+STU064,EE,Deloitte,Placed,10
+STU065,IT,Capgemini,Placed,11
+STU066,CSE,TCS,Placed,4
+STU067,IT,Cognizant,Placed,10
+STU068,EE,Cognizant,Placed,3
+STU069,IT,Not Placed,Not Placed,0
+STU070,CSE,Not Placed,Not Placed,0
+STU071,ECE,Not Placed,Not Placed,0
+STU072,ECE,Not Placed,Not Placed,0
+STU073,Civil,Not Placed,Not Placed,0
+STU074,IT,Deloitte,Placed,6
+STU075,CSE,Amazon,Placed,3
+STU076,CSE,Not Placed,Not Placed,0
+STU077,ME,TCS,Placed,11
+STU078,CSE,Infosys,Placed,12
+STU079,CSE,Cognizant,Placed,4
+STU080,ME,TCS,Placed,12
+STU081,CSE,Not Placed,Not Placed,0
+STU082,Civil,Deloitte,Placed,6
+STU083,Civil,Accenture,Placed,7
+STU084,EE,Deloitte,Placed,10
+STU085,ECE,TCS,Placed,10
+STU086,ME,Infosys,Placed,11
+STU087,IT,Wipro,Placed,8
+STU088,CSE,Amazon,Placed,7
+STU089,IT,Not Placed,Not Placed,0
+STU090,ME,TCS,Placed,11
+STU091,ECE,Wipro,Placed,7
+STU092,CSE,Wipro,Placed,7
+STU093,ECE,Amazon,Placed,6
+STU094,Civil,Capgemini,Placed,7
+STU095,CSE,Cognizant,Placed,7
+STU096,CSE,Amazon,Placed,5
+STU097,Civil,Wipro,Placed,10
+STU098,ME,Not Placed,Not Placed,0
+STU099,ME,Infosys,Placed,4
+STU100,Civil,TCS,Placed,8
+STU101,ME,Cognizant,Placed,5
+STU102,CSE,Amazon,Placed,3
+STU103,ECE,Accenture,Placed,4
+STU104,ECE,Not Placed,Not Placed,0
+STU105,ME,Accenture,Placed,5
+STU106,IT,Not Placed,Not Placed,0
+STU107,CSE,Amazon,Placed,9
+STU108,Civil,Deloitte,Placed,5
+STU109,Civil,Cognizant,Placed,3
+STU110,EE,Accenture,Placed,10
+STU111,ECE,Accenture,Placed,6
+STU112,CSE,Cognizant,Placed,8
+STU113,ECE,Deloitte,Placed,8
+STU114,Civil,Not Placed,Not Placed,0
+STU115,Civil,TCS,Placed,4
+STU116,ECE,Deloitte,Placed,3
+STU117,CSE,Not Placed,Not Placed,0
+STU118,ECE,Cognizant,Placed,12
+STU119,ME,Cognizant,Placed,12
+STU120,IT,TCS,Placed,9
+STU121,CSE,Amazon,Placed,9
+STU122,CSE,Amazon,Placed,4
+STU123,Civil,Deloitte,Placed,9
+STU124,ECE,Not Placed,Not Placed,0
+STU125,Civil,Wipro,Placed,6
+STU126,EE,Not Placed,Not Placed,0
+STU127,Civil,Deloitte,Placed,9
+STU128,ME,Deloitte,Placed,7
+STU129,IT,Not Placed,Not Placed,0
+STU130,ME,Capgemini,Placed,10
+STU131,EE,Capgemini,Placed,5
+STU132,Civil,Deloitte,Placed,11
+STU133,Civil,Infosys,Placed,6
+STU134,Civil,Accenture,Placed,6
+STU135,IT,TCS,Placed,6
+STU136,EE,Capgemini,Placed,9
+STU137,Civil,Cognizant,Placed,10
+STU138,EE,Wipro,Placed,3
+STU139,CSE,Not Placed,Not Placed,0
+STU140,IT,Capgemini,Placed,3
+STU141,ME,Infosys,Placed,10
+STU142,IT,Not Placed,Not Placed,0
+STU143,Civil,Capgemini,Placed,12
+STU144,Civil,Not Placed,Not Placed,0
+STU145,ME,Not Placed,Not Placed,0
+STU146,IT,Not Placed,Not Placed,0
+STU147,EE,Accenture,Placed,7
+STU148,ME,Not Placed,Not Placed,0
+STU149,Civil,Deloitte,Placed,10
+STU150,CSE,Accenture,Placed,7
+STU151,ECE,Infosys,Placed,5
+STU152,IT,Cognizant,Placed,5
+STU153,Civil,Infosys,Placed,9
+STU154,EE,Capgemini,Placed,9
+STU155,CSE,Cognizant,Placed,9
+STU156,ME,Cognizant,Placed,10
+STU157,CSE,Deloitte,Placed,9
+STU158,EE,Capgemini,Placed,6
+STU159,ECE,Not Placed,Not Placed,0
+STU160,EE,Cognizant,Placed,8
+STU161,Civil,Not Placed,Not Placed,0
+STU162,Civil,Capgemini,Placed,5
+STU163,ME,Cognizant,Placed,12
+STU164,ME,Infosys,Placed,9
+STU165,IT,Not Placed,Not Placed,0
+STU166,IT,Deloitte,Placed,9
+STU167,ECE,Capgemini,Placed,8
+STU168,ECE,Not Placed,Not Placed,0
+STU169,ECE,Not Placed,Not Placed,0
+STU170,ECE,Capgemini,Placed,3
+STU171,Civil,Amazon,Placed,6
+STU172,Civil,TCS,Placed,3
+STU173,IT,TCS,Placed,12
+STU174,IT,Wipro,Placed,10
+STU175,Civil,Accenture,Placed,10
+STU176,Civil,Amazon,Placed,5
+STU177,ME,Wipro,Placed,7
+STU178,CSE,Deloitte,Placed,12
+STU179,Civil,Not Placed,Not Placed,0
+STU180,EE,Infosys,Placed,12
+STU181,Civil,Infosys,Placed,7
+STU182,Civil,TCS,Placed,8
+STU183,ME,Not Placed,Not Placed,0
+STU184,Civil,Infosys,Placed,11
+STU185,Civil,TCS,Placed,9
+STU186,EE,Cognizant,Placed,8
+STU187,Civil,Not Placed,Not Placed,0
+STU188,Civil,Cognizant,Placed,5
+STU189,Civil,Capgemini,Placed,10
+STU190,EE,Amazon,Placed,6
+STU191,CSE,Capgemini,Placed,6
+STU192,EE,Not Placed,Not Placed,0
+STU193,ECE,Capgemini,Placed,8
+STU194,IT,Not Placed,Not Placed,0
+STU195,IT,Deloitte,Placed,8
+STU196,ECE,TCS,Placed,11
+STU197,IT,Accenture,Placed,9
+STU198,EE,Capgemini,Placed,10
+STU199,EE,Infosys,Placed,7
+STU200,IT,Not Placed,Not Placed,0
